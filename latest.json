@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "repository": "koresuke26/My-Original-RTX-Manager",
+  "app": {
+    "version": "6.0.53",
+    "url": "https://raw.githubusercontent.com/koresuke26/My-Original-RTX-Manager/main/MyOriginalRTXManager_v6.0.53.pyw",
+    "file_name": "MyOriginalRTXManager_v6.0.53.pyw",
+    "sha256": "c64ab3ed3ac4016dfbf0f1add1adc97e1ddc74866e56460a9091e3f4071492f5"
+  }
+}
